@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">SysRoot Manager</string>
+    <string name="nav_apps">Apps</string>
+    <string name="nav_path_map">Path Map</string>
+    <string name="nav_rescue">Rescue</string>
+    <string name="search_apps_placeholder">Search package, app name, or partition…</string>
+    <string name="root_status_checking">Probing root shell…</string>
+    <string name="root_status_granted">ROOT VERIFIED</string>
+    <string name="root_status_denied">NO ROOT (READ-ONLY INSPECTOR)</string>
+    <string name="action_uninstall_purge">Uninstall &amp; Purge All Files</string>
+    <string name="action_convert_to_user">Convert to User App</string>
+    <string name="action_convert_to_system">Convert to System App</string>
+    <string name="action_promote_update">Promote Update to Factory</string>
+    <string name="action_inspect_script">Dry-Run Shell Plan</string>
+    <string name="action_generate_rescue">Generate Recovery Zip</string>
+    <string name="action_export_zip">Export Flashable ZIP</string>
+    <string name="action_export_sh">Export .sh Script</string>
+    <string name="action_copy_script">Copy Script</string>
+    <string name="safety_checker_title">Dependency &amp; Bootloop Safety Checker</string>
+    <string name="fs_map_title">Android 17 (HyperOS 4) Path Map</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_refresh">Refresh packages and root status</string>
+    <string name="cd_copy">Copy to clipboard</string>
+    <string name="cd_app_icon">Application icon</string>
+    <string name="cd_clear_search">Clear search query</string>
+    <string name="cd_warning">Safety warning indicator</string>
+    <string name="cd_terminal">Execution terminal log</string>
+</resources>

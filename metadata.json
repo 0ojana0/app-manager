@@ -1,0 +1,6 @@
+{
+  "name": "SysRoot Manager",
+  "description": "Root-only Android 17 (HyperOS 4) system app manager with complete filesystem path mapping, app conversion, update promotion, dependency safety checker, and custom recovery script generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
